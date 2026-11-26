@@ -23,3 +23,9 @@ The notebook never overwrites existing result files; it stops with an error inst
 
 `figures/` contains the 12 figures produced by a full from-scratch run of this notebook
 (state counts identical to the report).
+
+## Report
+
+`pursuit_ego_target_only_report.pdf` is the written summary (21 Oct 2026) whose figures and tables the
+notebook reproduces. One known difference: in Table 1 / Fig 8 the report gives state 8's capture rate as
+2%; the exact value is 6/238 = 2.52% (a double-rounding artifact in the report), which the notebook shows as 2.5%.
